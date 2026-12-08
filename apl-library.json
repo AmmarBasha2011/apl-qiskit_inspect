@@ -1,0 +1,20 @@
+{
+  "name": "qiskit_inspect",
+  "package": "qiskit-inspect",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit_inspect للغة APL",
+  "description": "مكتبة qiskit_inspect للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_inspect.",
+  "entry": "qiskit_inspect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit-inspect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit_inspect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_inspect"
+}
